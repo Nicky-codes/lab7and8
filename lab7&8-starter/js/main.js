@@ -93,3 +93,7 @@ function cardHTML(item) {
     </div>
   `;
 }
+
+function renderCards() {
+  tourList.innerHTML = items.map(cardHTML).join("");
+}
