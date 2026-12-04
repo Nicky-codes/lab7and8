@@ -132,3 +132,5 @@ function handleSaveClick(event) {
 renderCards();
 
 tourList.addEventListener("click", handleSaveClick);
+
+updateSavedCount();
