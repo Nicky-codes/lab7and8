@@ -14,8 +14,8 @@ show("Warm-up page is working");
 
 // Task 1: Variables
 
-const name = "Your Name";
-const city = "Your City";
+const name = "Nicole";
+const city = "Mississauga";
 let visits = 0;
 
 visits++;
