@@ -60,3 +60,13 @@ themeBtn.addEventListener("click", toggleTheme);
 
 const tourList = document.querySelector("#tourList");
 const savedCount = document.querySelector("#savedCount");
+
+function priceLabel(price) {
+  if (price === 0) {
+    return "Free";
+  } else if (price < 5) {
+    return "Under $5";
+  } else {
+    return "$" + price;
+  }
+}
