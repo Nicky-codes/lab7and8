@@ -24,3 +24,5 @@ pageTitle.textContent = "Welcome to the Campus Cafe";
 
 const note = document.querySelector("#note");
 const noteBtn = document.querySelector("#noteBtn");
+
+const themeBtn = document.querySelector("#themeBtn");
