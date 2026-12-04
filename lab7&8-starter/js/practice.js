@@ -72,3 +72,15 @@ for (const item of cafeItems) {
 
 
 // Task 5: Function with a loop (totalPrice)
+
+function totalPrice(items) {
+  let total = 0;
+
+  for (const item of items) {
+    total += item.price;
+  }
+
+  return total;
+}
+
+show(`Total price of all four items: $${totalPrice(cafeItems)}`);
