@@ -55,3 +55,8 @@ function toggleTheme() {
 
 noteBtn.addEventListener("click", toggleNote);
 themeBtn.addEventListener("click", toggleTheme);
+
+// PART C: CARDS FROM AN ARRAY
+
+const tourList = document.querySelector("#tourList");
+const savedCount = document.querySelector("#savedCount");
