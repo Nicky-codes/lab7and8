@@ -14,6 +14,14 @@ show("Warm-up page is working");
 
 // Task 1: Variables
 
+const name = "Your Name";
+const city = "Your City";
+let visits = 0;
+
+visits++;
+
+show(`Hello, ${name} from ${city}. Visits: ${visits}.`);
+
 
 // Task 2: Function and if (ticketLabel)
 
