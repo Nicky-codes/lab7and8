@@ -52,3 +52,6 @@ function toggleTheme() {
     themeBtn.setAttribute("aria-pressed", "false");
   }
 }
+
+noteBtn.addEventListener("click", toggleNote);
+themeBtn.addEventListener("click", toggleTheme);
