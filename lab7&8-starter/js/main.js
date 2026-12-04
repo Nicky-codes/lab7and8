@@ -97,3 +97,11 @@ function cardHTML(item) {
 function renderCards() {
   tourList.innerHTML = items.map(cardHTML).join("");
 }
+
+function updateSavedCount() {
+  const savedButtons = tourList.querySelectorAll(
+    '.save-btn[aria-pressed="true"]'
+  );
+
+  savedCount.textContent = savedButtons.length;
+}
