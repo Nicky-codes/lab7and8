@@ -105,3 +105,30 @@ function updateSavedCount() {
 
   savedCount.textContent = savedButtons.length;
 }
+
+function handleSaveClick(event) {
+  const button = event.target.closest(".save-btn");
+
+  if (!button || !tourList.contains(button)) {
+    return;
+  }
+
+  const card = button.closest(".card");
+  const isSaved = button.getAttribute("aria-pressed") === "true";
+
+  if (isSaved) {
+    button.textContent = "Save";
+    button.setAttribute("aria-pressed", "false");
+    card.classList.remove("is-saved");
+  } else {
+    button.textContent = "Saved";
+    button.setAttribute("aria-pressed", "true");
+    card.classList.add("is-saved");
+  }
+
+  updateSavedCount();
+}
+
+renderCards();
+
+tourList.addEventListener("click", handleSaveClick);
