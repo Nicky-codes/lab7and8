@@ -19,3 +19,5 @@
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
 
+const pageTitle = document.querySelector("#pageTitle");
+pageTitle.textContent = "Welcome to the Campus Cafe";
