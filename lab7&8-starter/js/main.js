@@ -39,4 +39,16 @@ function toggleNote() {
   }
 }
 
+function toggleTheme() {
+  const html = document.documentElement;
 
+  if (html.getAttribute("data-bs-theme") === "light") {
+    html.setAttribute("data-bs-theme", "dark");
+    themeBtn.textContent = "Light mode";
+    themeBtn.setAttribute("aria-pressed", "true");
+  } else {
+    html.setAttribute("data-bs-theme", "light");
+    themeBtn.textContent = "Dark mode";
+    themeBtn.setAttribute("aria-pressed", "false");
+  }
+}
